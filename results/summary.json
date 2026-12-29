@@ -1,0 +1,181 @@
+{
+  "stream_events": 60300,
+  "planted_truth": {
+    "duplicates": 1187,
+    "malformed": 640,
+    "burst_events": 300
+  },
+  "burst_runs": [
+    {
+      "events": 60300,
+      "processed": 60300,
+      "seconds": 0.491,
+      "events_per_second": 122762,
+      "events_per_hour": 441942034,
+      "latency_ms": {
+        "p50": 252.24,
+        "p95": 263.7,
+        "p99": 263.98,
+        "max": 264.03,
+        "mean": 248.48
+      },
+      "outcomes": {
+        "accepted": 58273,
+        "duplicate": 1187,
+        "flagged": 200,
+        "rejected": 640
+      },
+      "partitions": 1
+    },
+    {
+      "events": 60300,
+      "processed": 60300,
+      "seconds": 0.472,
+      "events_per_second": 127742,
+      "events_per_hour": 459870811,
+      "latency_ms": {
+        "p50": 241.07,
+        "p95": 378.51,
+        "p99": 397.43,
+        "max": 402.85,
+        "mean": 238.76
+      },
+      "outcomes": {
+        "accepted": 58273,
+        "duplicate": 1187,
+        "flagged": 200,
+        "rejected": 640
+      },
+      "partitions": 4
+    },
+    {
+      "events": 60300,
+      "processed": 60300,
+      "seconds": 0.483,
+      "events_per_second": 124751,
+      "events_per_hour": 449105171,
+      "latency_ms": {
+        "p50": 241.56,
+        "p95": 396.75,
+        "p99": 432.8,
+        "max": 445.88,
+        "mean": 242.19
+      },
+      "outcomes": {
+        "accepted": 58273,
+        "duplicate": 1187,
+        "flagged": 200,
+        "rejected": 640
+      },
+      "partitions": 8
+    },
+    {
+      "events": 60300,
+      "processed": 60300,
+      "seconds": 0.503,
+      "events_per_second": 119772,
+      "events_per_hour": 431179471,
+      "latency_ms": {
+        "p50": 248.55,
+        "p95": 417.76,
+        "p99": 461.93,
+        "max": 484.09,
+        "mean": 248.93
+      },
+      "outcomes": {
+        "accepted": 58273,
+        "duplicate": 1187,
+        "flagged": 200,
+        "rejected": 640
+      },
+      "partitions": 16
+    }
+  ],
+  "paced_runs": [
+    {
+      "events": 1390,
+      "processed": 1390,
+      "seconds": 10.0,
+      "events_per_second": 139,
+      "events_per_hour": 500378,
+      "latency_ms": {
+        "p50": 0.05,
+        "p95": 0.08,
+        "p99": 0.11,
+        "max": 0.22,
+        "mean": 0.05
+      },
+      "outcomes": {
+        "accepted": 1343,
+        "duplicate": 32,
+        "rejected": 15
+      },
+      "paced_rate_per_second": 139,
+      "paced_rate_per_hour": 500400
+    },
+    {
+      "events": 10000,
+      "processed": 10000,
+      "seconds": 10.001,
+      "events_per_second": 1000,
+      "events_per_hour": 3599553,
+      "latency_ms": {
+        "p50": 0.1,
+        "p95": 0.16,
+        "p99": 0.21,
+        "max": 0.75,
+        "mean": 0.1
+      },
+      "outcomes": {
+        "accepted": 9681,
+        "duplicate": 221,
+        "rejected": 98
+      },
+      "paced_rate_per_second": 1000,
+      "paced_rate_per_hour": 3600000
+    },
+    {
+      "events": 20000,
+      "processed": 20000,
+      "seconds": 4.0,
+      "events_per_second": 5000,
+      "events_per_hour": 17998407,
+      "latency_ms": {
+        "p50": 0.27,
+        "p95": 0.41,
+        "p99": 0.48,
+        "max": 0.71,
+        "mean": 0.27
+      },
+      "outcomes": {
+        "accepted": 19385,
+        "duplicate": 408,
+        "rejected": 207
+      },
+      "paced_rate_per_second": 5000,
+      "paced_rate_per_hour": 18000000
+    },
+    {
+      "events": 20000,
+      "processed": 20000,
+      "seconds": 1.002,
+      "events_per_second": 19958,
+      "events_per_hour": 71848077,
+      "latency_ms": {
+        "p50": 0.81,
+        "p95": 1.29,
+        "p99": 1.51,
+        "max": 2.35,
+        "mean": 0.81
+      },
+      "outcomes": {
+        "accepted": 19385,
+        "duplicate": 408,
+        "rejected": 207
+      },
+      "paced_rate_per_second": 20000,
+      "paced_rate_per_hour": 72000000
+    }
+  ],
+  "notes": "Local single-machine measurement. In-process broker and in-memory state are Kafka/Redis stand-ins; see README. 139/sec = 500K events/hour, the resume-scale reference rate."
+}
